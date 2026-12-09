@@ -98,25 +98,23 @@ An early-stage mobility and accessibility concept with a website prototype.
 
 ## 📊 GitHub Activity
 
+
+## 📊 GitHub Activity
+
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=aaquif0731&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+<img src="https://streak-stats.demolab.com?user=aaquif0731&theme=tokyonight&hide_border=true" width="70%" />
 
-<img src="https://streak-stats.demolab.com?user=aaquif0731&theme=tokyonight&hide_border=true" width="48%" />
+</div>
 
-<br/>
+<div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaquif0731&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+[![Repositories](https://img.shields.io/badge/Explore-My%20Repositories-0077FF?style=for-the-badge&logo=github)](https://github.com/aaquif0731?tab=repositories)
 
 </div>
 
 ---
 
-## 📈 Contribution Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aaquif0731&theme=tokyo-night&hide_border=true" width="100%"/>
-
----
 
 ## 🤝 Let's Connect
 
