@@ -96,8 +96,6 @@ An early-stage mobility and accessibility concept with a website prototype.
 
 ---
 
-## 📊 GitHub Activity
-
 
 ## 📊 GitHub Activity
 
