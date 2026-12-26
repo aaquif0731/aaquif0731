@@ -1,61 +1,38 @@
 <div align="center">
 
-<img src="./assets/developer-banner.gif" alt="Aaquif Ansari – CSE undergraduate, software engineering. Animated circuit and orbital signals." width="100%"/>
+<img src="./assets/identity-scan.gif" width="100%" alt="Animated ASCII portrait of Aaquif Ansari; Computer Science and Engineering undergraduate in Guwahati; exploring web development, UI/UX, applied AI and software systems."/>
 
 </div>
 
-## `01` / About
-
-I'm **Md Aaquif Ansari**, a Computer Science & Engineering undergraduate at **The Assam Royal Global University, Guwahati**.
-
-I enjoy turning ideas into useful digital experiences, from interface design to the systems that power them. I'm building my foundations in software engineering and exploring how AI can make everyday workflows smarter.
+I'm **Md Aaquif Ansari**, a Computer Science & Engineering student at The Assam Royal Global University. Learning by building useful digital experiences and exploring the systems behind them.
 
 <div align="center">
-<img src="./assets/developer-terminal.gif" alt="Developer profile: CSE student; web development, UI/UX and applied AI; exploring backend systems, APIs and cloud infrastructure." width="100%"/>
+<img src="./assets/technology-stack.png" width="100%" alt="Technology stack: HTML/CSS, JavaScript, React, Figma, Git, Python, C/C++ and SQLite. Learning and exploring."/>
 </div>
 
-## `02` / Technology radar
-
-**Working with & learning**
+## `02 // PUBLIC REPOSITORIES`
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,figma,git,github,vscode&perline=8" alt="HTML, CSS, JavaScript, React, Figma, Git, GitHub and VS Code" />
+<a href="https://github.com/aaquif0731/aaquif0731.github.io"><img src="./assets/developer-portfolio.png" width="48%" alt="Developer portfolio — interactive responsive web portfolio with animations. Open the GitHub repository."/></a>
+<a href="https://github.com/aaquif0731/server-monitoring-system"><img src="./assets/server-monitoring.png" width="48%" alt="Server monitoring system — JavaScript infrastructure and uptime dashboard. Open the GitHub repository."/></a>
 </div>
 
-**Exploring next**
+## `03 // ACTIVITY`
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=ts,nextjs,nodejs,express,python,cpp,mysql,mongodb&perline=8" alt="TypeScript, Next.js, Node.js, Express, Python, C++, MySQL and MongoDB" />
-<br/>
-<img src="https://skillicons.dev/icons?i=postgres,linux,bash,docker,aws,nginx,vercel,flutter&perline=8" alt="PostgreSQL, Linux, Bash, Docker, AWS, Nginx, Vercel and Flutter" />
+<img src="https://streak-stats.demolab.com?user=aaquif0731&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" width="70%"/>
 </div>
 
-These reflect my learning journey and interests, not a claim of expertise in every technology.
+[View public contribution history](https://github.com/aaquif0731?tab=overview)
 
-## `03` / Focus areas
-
-| DESIGN & FRONTEND | SOFTWARE & SYSTEMS | INTELLIGENT WORKFLOWS |
-| :--- | :--- | :--- |
-| UX thinking & responsive web | Programming fundamentals | Applied AI & automation |
-| Accessible interfaces | APIs & databases | Mobile development |
-| UI prototyping | Backend & cloud infrastructure | Practical problem-solving |
-
-## `04` / GitHub activity
-
-<div align="center">
-<img src="https://streak-stats.demolab.com?user=aaquif0731&theme=tokyonight&hide_border=true" alt="GitHub contribution streak (live statistics)" width="70%"/>
-</div>
-
-[View contribution history on GitHub](https://github.com/aaquif0731?tab=overview)
-
-## `05` / Connect
+## `04 // CONNECT`
 
 Open to internships, learning opportunities and meaningful collaboration.
 
 <div align="center">
 
-[Email](mailto:aaquif0731@gmail.com) &nbsp;·&nbsp; [GitHub](https://github.com/aaquif0731) &nbsp;·&nbsp; [Portfolio](https://aaquif0731.github.io/profile.html)
+[Email](mailto:aaquif0731@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mdaaquifansari) · [GitHub](https://github.com/aaquif0731)
 
-`LEARN  →  BUILD  →  BREAK  →  IMPROVE  →  REPEAT`
+`LEARN  /  BUILD  /  ITERATE`
 
 </div>
